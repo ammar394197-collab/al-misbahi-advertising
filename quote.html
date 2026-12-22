@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>طلب عرض سعر | المصباحي للدعاية والإعلان</title>
+  <meta
+    name="description"
+    content="اطلب عرض سعر مخصص لمشروعك في الهوية التجارية، المطبوعات، اللوحات الإعلانية، البنرات أو الإعلانات التجارية من شركة المصباحي للدعاية والإعلان."
+  />
+  <meta name="theme-color" content="#0D0D0D" />
+
+  <script>
+    (function () {
+      try {
+        var lang = localStorage.getItem("alm_lang");
+        if (lang === "en") {
+          document.documentElement.lang = "en";
+          document.documentElement.dir = "ltr";
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='6' fill='%230D0D0D'/%3E%3Cpath d='M18 6L28 18L18 30L8 18Z' fill='%23F54E14'/%3E%3Cpath d='M18 12L23 18L18 24L13 18Z' fill='%23FFFFFF'/%3E%3C/svg%3E" />
+</head>
+<body data-page="quote">
+  <a href="#mainContent" class="skip-link" data-i18n="skip">انتقل إلى المحتوى الرئيسي</a>
+
+  <!-- Header -->
+  <header class="site-header is-solid" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="المصباحي للدعاية والإعلان">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="6" fill="#141414" />
+          <path d="M20 7L31 20L20 33L9 20L20 7Z" fill="#F54E14" />
+          <path d="M20 13.5L25.5 20L20 26.5L14.5 20L20 13.5Z" fill="#F7F5F2" />
+          <rect x="19" y="18.5" width="2" height="14.5" fill="#141414" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name" data-i18n="brand.name">المصباحي</span>
+          <span class="brand-sub" data-i18n="brand.sub">للدعاية والإعلان</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="index.html#home" class="nav-link" data-i18n="nav.home">الرئيسية</a>
+        <a href="index.html#about" class="nav-link" data-i18n="nav.about">من نحن</a>
+        <a href="index.html#services" class="nav-link" data-i18n="nav.services">خدماتنا</a>
+        <a href="index.html#portfolio" class="nav-link" data-i18n="nav.portfolio">أعمالنا</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="lang-toggle" id="langToggleHeader" data-lang-toggle aria-label="التبديل إلى اللغة الإنجليزية">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M2 12h20"></path>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+          <span class="lang-label">EN</span>
+        </button>
+
+        <a href="#quoteFormSection" class="btn btn-primary btn-sm header-cta-desktop">
+          <span data-i18n="nav.quote">طلب عرض سعر</span>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+          aria-label="فتح القائمة"
+        >
+          <span class="hamburger" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile menu">
+    <nav class="mobile-nav-list">
+      <a href="index.html#home" class="mobile-nav-link">
+        <span data-i18n="nav.home">الرئيسية</span>
+        <span class="mobile-nav-index">01</span>
+      </a>
+      <a href="index.html#about" class="mobile-nav-link">
+        <span data-i18n="nav.about">من نحن</span>
+        <span class="mobile-nav-index">02</span>
+      </a>
+      <a href="index.html#services" class="mobile-nav-link">
+        <span data-i18n="nav.services">خدماتنا</span>
+        <span class="mobile-nav-index">03</span>
+      </a>
+      <a href="index.html#portfolio" class="mobile-nav-link">
+        <span data-i18n="nav.portfolio">أعمالنا</span>
+        <span class="mobile-nav-index">04</span>
+      </a>
+      <a href="quote.html" class="mobile-nav-link is-active">
+        <span data-i18n="nav.quote">طلب عرض سعر</span>
+        <span class="mobile-nav-index">05</span>
+      </a>
+    </nav>
+
+    <div class="mobile-drawer-footer">
+      <a href="#" class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer" data-whatsapp-link>
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.01c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.12.1-1.81-.11-.42-.13-.95-.31-1.64-.61-2.89-1.25-4.78-4.16-4.92-4.35-.14-.19-1.17-1.56-1.17-2.98 0-1.42.74-2.12 1-2.41.26-.29.57-.36.76-.36h.55c.18 0 .41-.07.64.49.24.57.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.62-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.67.79 1.95.93.29.14.48.21.55.33.07.12.07.69-.17 1.37z"/>
+        </svg>
+        <span data-i18n="ctaBand.whatsapp">تواصل عبر واتساب</span>
+      </a>
+    </div>
+  </div>
+
+  <main id="mainContent">
+    <!-- Page Hero -->
+    <section class="page-hero textured-dark">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html" data-i18n="quotePage.breadcrumbHome">الرئيسية</a>
+          <span aria-hidden="true">/</span>
+          <span data-i18n="quotePage.breadcrumbCurrent">طلب عرض سعر</span>
+        </nav>
+
+        <p class="eyebrow" data-i18n="quotePage.eyebrow">طلب عرض سعر</p>
+        <h1 class="page-hero-title" data-i18n="quotePage.title">أخبرنا عن مشروعك القادم</h1>
+        <p class="page-hero-desc" data-i18n="quotePage.desc">
+          املأ النموذج التالي بتفاصيل طلبك وسيقوم فريق المصباحي للدعاية والإعلان بمراجعته والتواصل معك بعرض سعر مفصل.
+        </p>
+      </div>
+    </section>
+
+    <!-- Quote Form & Contact Sidebar -->
+    <section class="quote-section ivory-section" id="quoteFormSection">
+      <div class="container">
+        <div class="quote-layout">
+          <!-- Sidebar -->
+          <aside class="quote-sidebar">
+            <div class="info-panel">
+              <h2 data-i18n="quotePage.contactTitle">معلومات التواصل المباشر</h2>
+              <div class="info-list">
+                <div class="info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                  <div>
+                    <p class="info-item-label" data-i18n="quotePage.phoneLabel">الهاتف وواتساب</p>
+                    <a href="tel:+966500000000" class="info-item-val ltr-num">+966 50 000 0000</a>
+                  </div>
+                </div>
+
+                <div class="info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                  <div>
+                    <p class="info-item-label" data-i18n="quotePage.emailLabel">البريد الإلكتروني</p>
+                    <a href="mailto:info@almisbahi-adv.com" class="info-item-val ltr-num">info@almisbahi-adv.com</a>
+                  </div>
+                </div>
+
+                <div class="info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  <div>
+                    <p class="info-item-label" data-i18n="quotePage.locationLabel">الموقع</p>
+                    <p class="info-item-val" data-contact-city>الرياض، المملكة العربية السعودية</p>
+                  </div>
+                </div>
+
+                <div class="info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                  <div>
+                    <p class="info-item-label" data-i18n="quotePage.hoursLabel">أوقات العمل</p>
+                    <p class="info-item-val" data-contact-hours>الأحد – الخميس: 9:00 صباحاً – 6:00 مساءً</p>
+                  </div>
+                </div>
+              </div>
+
+              <a href="#" class="btn btn-whatsapp" style="width: 100%; margin-top: 1.5rem" target="_blank" rel="noopener noreferrer" data-whatsapp-link>
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.01c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.12.1-1.81-.11-.42-.13-.95-.31-1.64-.61-2.89-1.25-4.78-4.16-4.92-4.35-.14-.19-1.17-1.56-1.17-2.98 0-1.42.74-2.12 1-2.41.26-.29.57-.36.76-.36h.55c.18 0 .41-.07.64.49.24.57.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.62-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.67.79 1.95.93.29.14.48.21.55.33.07.12.07.69-.17 1.37z"/>
+                </svg>
+                <span data-i18n="ctaBand.whatsapp">تواصل عبر واتساب</span>
+              </a>
+            </div>
+
+            <ul class="promise-list">
+              <li class="promise-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span data-i18n="quotePage.promise1">رد سريع بعرض سعر مفصل خلال 24 – 48 ساعة عمل.</span>
+              </li>
+              <li class="promise-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span data-i18n="quotePage.promise2">استشارة أولية مجانية لتحديد أفضل حل بصري ومطباعي.</span>
+              </li>
+              <li class="promise-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span data-i18n="quotePage.promise3">سرية تامة لجميع ملفات ومعلومات مشروعك.</span>
+              </li>
+            </ul>
+          </aside>
+
+          <!-- Form Wrapper -->
+          <div class="quote-form-wrap">
+            <form id="quoteForm" novalidate>
+              <div class="form-grid">
+                <div class="field" id="fieldFullName">
+                  <label for="fullName">
+                    <span data-i18n="quotePage.form.fullName">الاسم الكامل</span>
+                    <span class="req" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="fullName"
+                    name="fullName"
+                    class="input"
+                    required
+                    autocomplete="name"
+                    data-i18n-placeholder="quotePage.form.fullNamePh"
+                    placeholder="مثال: عبدالله العتيبي"
+                  />
+                  <span class="field-error" role="alert"></span>
+                </div>
+
+                <div class="field" id="fieldCompany">
+                  <label for="company" data-i18n="quotePage.form.company">اسم الشركة أو المشروع</label>
+                  <input
+                    type="text"
+                    id="company"
+                    name="company"
+                    class="input"
+                    autocomplete="organization"
+                    data-i18n-placeholder="quotePage.form.companyPh"
+                    placeholder="مثال: مجموعة الأفق (اختياري)"
+                  />
+                </div>
+
+                <div class="field" id="fieldPhone">
+                  <label for="phone">
+                    <span data-i18n="quotePage.form.phone">رقم الجوال (واتساب)</span>
+                    <span class="req" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    class="input"
+                    dir="ltr"
+                    style="text-align: start"
+                    required
+                    autocomplete="tel"
+                    data-i18n-placeholder="quotePage.form.phonePh"
+                    placeholder="05X XXX XXXX"
+                  />
+                  <span class="field-error" role="alert"></span>
+                </div>
+
+                <div class="field" id="fieldEmail">
+                  <label for="email">
+                    <span data-i18n="quotePage.form.email">البريد الإلكتروني</span>
+                    <span class="req" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    class="input"
+                    dir="ltr"
+                    style="text-align: start"
+                    required
+                    autocomplete="email"
+                    data-i18n-placeholder="quotePage.form.emailPh"
+                    placeholder="name@company.com"
+                  />
+                  <span class="field-error" role="alert"></span>
+                </div>
+
+                <fieldset class="field field-full" id="fieldServices" style="border: none; padding: 0">
+                  <legend class="field-legend">
+                    <span data-i18n="quotePage.form.serviceLegend">الخدمة المطلوبة</span>
+                    <span class="req" aria-hidden="true">*</span>
+                  </legend>
+                  <div class="service-chips" id="serviceChips"></div>
+                  <span class="field-error" role="alert"></span>
+                </fieldset>
+
+                <div class="field" id="fieldBudget">
+                  <label for="budget" data-i18n="quotePage.form.budget">الميزانية التقديرية</label>
+                  <select id="budget" name="budget" class="select">
+                    <option value="" data-i18n="quotePage.form.budgetOpt0">اختر النطاق المناسب</option>
+                    <option value="under-3k" data-i18n="quotePage.form.budgetOpt1">أقل من 3,000 ر.س</option>
+                    <option value="3k-8k" data-i18n="quotePage.form.budgetOpt2">3,000 – 8,000 ر.س</option>
+                    <option value="8k-20k" data-i18n="quotePage.form.budgetOpt3">8,000 – 20,000 ر.س</option>
+                    <option value="over-20k" data-i18n="quotePage.form.budgetOpt4">أكثر من 20,000 ر.س</option>
+                    <option value="flexible" data-i18n="quotePage.form.budgetOpt5">غير محددة — أرغب في استشارة</option>
+                  </select>
+                </div>
+
+                <div class="field" id="fieldTimeline">
+                  <label for="timeline" data-i18n="quotePage.form.timeline">الموعد المطلوب للتسليم</label>
+                  <select id="timeline" name="timeline" class="select">
+                    <option value="" data-i18n="quotePage.form.timelineOpt0">اختر الإطار الزمني</option>
+                    <option value="urgent" data-i18n="quotePage.form.timelineOpt1">عاجل (خلال أسبوع)</option>
+                    <option value="standard" data-i18n="quotePage.form.timelineOpt2">قياسي (2 – 3 أسابيع)</option>
+                    <option value="flexible" data-i18n="quotePage.form.timelineOpt3">مرن (شهر أو أكثر)</option>
+                  </select>
+                </div>
+
+                <div class="field field-full" id="fieldDetails">
+                  <label for="details">
+                    <span data-i18n="quotePage.form.details">تفاصيل المشروع والطلب</span>
+                    <span class="req" aria-hidden="true">*</span>
+                  </label>
+                  <textarea
+                    id="details"
+                    name="details"
+                    class="textarea"
+                    required
+                    data-i18n-placeholder="quotePage.form.detailsPh"
+                    placeholder="اشرح فكرة مشروعك، المقاسات أو الكميات إن وجدت، وأي ملاحظات أو أهداف ترغب في تحقيقها..."
+                  ></textarea>
+                  <span class="field-error" role="alert"></span>
+                </div>
+
+                <div class="field field-full" id="fieldFile">
+                  <label for="attachment" data-i18n="quotePage.form.attachment">مرفق تعريفي أو مرجع بصري (اختياري)</label>
+                  <div class="dropzone" id="dropzone">
+                    <input type="file" id="attachment" name="attachment" accept=".pdf,.png,.jpg,.jpeg" />
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <polyline points="17 8 12 3 7 8"></polyline>
+                      <line x1="12" y1="3" x2="12" y2="15"></line>
+                    </svg>
+                    <span class="dropzone-title" data-i18n="quotePage.form.dropTitle">اضغط لاختيار ملف أو اسحبه هنا</span>
+                    <span class="dropzone-hint" data-i18n="quotePage.form.dropHint">PDF, PNG, JPG حتى 10 ميجابايت</span>
+                  </div>
+                  <div class="file-selected" id="fileSelected">
+                    <span id="fileName"></span>
+                    <button type="button" class="file-remove" id="fileRemove" data-i18n="quotePage.form.removeFile">إزالة</button>
+                  </div>
+                  <span class="field-error" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-submit-row">
+                <p class="form-privacy-note" data-i18n="quotePage.form.privacy">
+                  نموذج تجريبي تفاعلي للعرض — يتم التحقق من جميع المدخلات فورياً وعرض ملخص الطلب.
+                </p>
+                <button type="submit" class="btn btn-primary btn-arrow" id="quoteSubmitBtn">
+                  <span data-i18n="quotePage.form.submit">إرسال طلب عرض السعر</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </form>
+
+            <!-- Confirmation Receipt -->
+            <div class="quote-success" id="quoteSuccess" role="status" aria-live="polite">
+              <div class="success-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h2 class="success-title" data-i18n="quotePage.success.title">تم استلام طلب عرض السعر بنجاح</h2>
+                <p style="color: var(--text-dark-muted); margin-top: 0.45rem" data-i18n="quotePage.success.desc">
+                  شكراً لتواصلك مع شركة المصباحي للدعاية والإعلان. تم تسجيل طلبك التجريبي بنجاح ويمكنك إرساله مباشرة عبر واتساب لتسريع المتابعة.
+                </p>
+              </div>
+
+              <div class="success-summary">
+                <div>
+                  <p class="spec-label" data-i18n="quotePage.success.refLabel">رقم الطلب</p>
+                  <p class="spec-value success-ref ltr-num" id="successRef"></p>
+                </div>
+                <div>
+                  <p class="spec-label" data-i18n="quotePage.success.nameLabel">الاسم</p>
+                  <p class="spec-value" id="successName"></p>
+                </div>
+                <div style="grid-column: 1 / -1">
+                  <p class="spec-label" data-i18n="quotePage.success.servicesLabel">الخدمات</p>
+                  <p class="spec-value" id="successServices"></p>
+                </div>
+                <div>
+                  <p class="spec-label" data-i18n="quotePage.success.budgetLabel">الميزانية</p>
+                  <p class="spec-value" id="successBudget"></p>
+                </div>
+                <div>
+                  <p class="spec-label" data-i18n="quotePage.success.timelineLabel">المدة</p>
+                  <p class="spec-value" id="successTimeline"></p>
+                </div>
+              </div>
+
+              <div class="success-actions">
+                <a href="#" class="btn btn-whatsapp" id="successWhatsApp" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.01c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.12.1-1.81-.11-.42-.13-.95-.31-1.64-.61-2.89-1.25-4.78-4.16-4.92-4.35-.14-.19-1.17-1.56-1.17-2.98 0-1.42.74-2.12 1-2.41.26-.29.57-.36.76-.36h.55c.18 0 .41-.07.64.49.24.57.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.62-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.67.79 1.95.93.29.14.48.21.55.33.07.12.07.69-.17 1.37z"/>
+                  </svg>
+                  <span data-i18n="quotePage.success.sendWhatsApp">إرسال الملخص عبر واتساب</span>
+                </a>
+                <button type="button" class="btn btn-outline-dark" id="copyRefBtn">
+                  <span data-i18n="quotePage.success.copyRef">نسخ رقم الطلب</span>
+                </button>
+                <button type="button" class="btn btn-dark" id="newRequestBtn">
+                  <span data-i18n="quotePage.success.newRequest">تقديم طلب جديد</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+      <div class="container">
+        <p class="eyebrow" data-i18n="quotePage.faq.eyebrow">الأسئلة الشائعة</p>
+        <h2 class="section-title" data-i18n="quotePage.faq.title">إجابات سريعة قبل بدء مشروعك</h2>
+
+        <div class="faq-list">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span data-i18n="quotePage.faq.q1">كم يستغرق تنفيذ تصميم الهوية التجارية الكاملة؟</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p data-i18n="quotePage.faq.a1">تستغرق الهوية التجارية عادةً من أسبوعين إلى أربعة أسابيع عمل، وتشمل مرحلة البحث، تقديم المفاهيم الأولية، المراجعات، ثم تسليم دليل الهوية والملفات المصدرية كاملة.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="quotePage.faq.q2">هل تشمل خدماتكم الطباعة والتركيب للوحات الإعلانية والبنرات؟</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p data-i18n="quotePage.faq.a2">نعم، نوفر التصميم الاحترافي مع الإشراف الكامل على الطباعة، اختيار الخامات المناسبة، وتجهيز اللوحات الخارجية والبنرات وفق المواصفات القياسية.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="quotePage.faq.q3">ما هي صيغ الملفات التي أستلمها بعد الاعتماد؟</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p data-i18n="quotePage.faq.a3">تستلم كافة الملفات مفتوحة المصدر وعالية الدقة (AI, EPS, PDF) الجاهزة للطباعة، بالإضافة إلى صيغ (PNG, JPG, SVG) المناسبة للمواقع ومنصات التواصل الاجتماعي.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="quotePage.faq.q4">هل يمكن تعديل التصميم بعد العرض الأول؟</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p data-i18n="quotePage.faq.a4">بالتأكيد. تتضمن جميع باقاتنا جولات مراجعة منظمة لضبط الألوان، الخطوط، والتفاصيل حتى تصل النتيجة النهائية إلى تطلعاتك الكاملة.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand">
+            <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <rect width="40" height="40" rx="6" fill="#181818" />
+              <path d="M20 7L31 20L20 33L9 20L20 7Z" fill="#F54E14" />
+              <path d="M20 13.5L25.5 20L20 26.5L14.5 20L20 13.5Z" fill="#F7F5F2" />
+              <rect x="19" y="18.5" width="2" height="14.5" fill="#181818" />
+            </svg>
+            <span class="brand-text">
+              <span class="brand-name" data-i18n="brand.name">المصباحي</span>
+              <span class="brand-sub" data-i18n="brand.sub">للدعاية والإعلان</span>
+            </span>
+          </a>
+          <p class="footer-about" data-i18n="footer.about">
+            المصباحي للدعاية والإعلان — وكالة متخصصة في تصميم الهويات التجارية، المطبوعات، اللوحات الإعلانية، والحملات التجارية بمعايير عصرية فاخرة.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading" data-i18n="footer.navHeading">روابط سريعة</h3>
+          <ul class="footer-links">
+            <li><a href="index.html#home" class="footer-link" data-i18n="nav.home">الرئيسية</a></li>
+            <li><a href="index.html#about" class="footer-link" data-i18n="nav.about">من نحن</a></li>
+            <li><a href="index.html#services" class="footer-link" data-i18n="nav.services">خدماتنا</a></li>
+            <li><a href="index.html#portfolio" class="footer-link" data-i18n="nav.portfolio">أعمالنا</a></li>
+            <li><a href="quote.html" class="footer-link" data-i18n="nav.quote">طلب عرض سعر</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading" data-i18n="footer.servicesHeading">الخدمات</h3>
+          <ul class="footer-links">
+            <li><a href="quote.html?service=identity" class="footer-link" data-i18n="portfolio.filters.identity">الهويات التجارية</a></li>
+            <li><a href="quote.html?service=print" class="footer-link" data-i18n="portfolio.filters.print">المطبوعات والبروشورات</a></li>
+            <li><a href="quote.html?service=billboards" class="footer-link" data-i18n="portfolio.filters.billboards">اللوحات الإعلانية</a></li>
+            <li><a href="quote.html?service=banners" class="footer-link" data-i18n="portfolio.filters.banners">البنرات والملصقات</a></li>
+            <li><a href="quote.html?service=ads" class="footer-link" data-i18n="portfolio.filters.ads">الإعلانات التجارية</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading" data-i18n="footer.contactHeading">تواصل معنا</h3>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+              <a href="tel:+966500000000" class="ltr-num">+966 50 000 0000</a>
+            </li>
+            <li class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <a href="mailto:info@almisbahi-adv.com" class="ltr-num">info@almisbahi-adv.com</a>
+            </li>
+            <li class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span data-contact-city>الرياض، المملكة العربية السعودية</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p data-i18n="footer.rights">© 2026 المصباحي للدعاية والإعلان. جميع الحقوق محفوظة.</p>
+        <p class="footer-note" data-i18n="footer.demoNote">مشروع تجريبي للعرض — بيانات الاتصال والأعمال لأغراض العرض التقديمي.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="#"
+    class="whatsapp-float"
+    id="whatsappFloat"
+    target="_blank"
+    rel="noopener noreferrer"
+    data-whatsapp-link
+    data-i18n-aria="whatsapp.floatAria"
+    aria-label="تواصل معنا مباشرة عبر واتساب"
+  >
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.01c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.12.1-1.81-.11-.42-.13-.95-.31-1.64-.61-2.89-1.25-4.78-4.16-4.92-4.35-.14-.19-1.17-1.56-1.17-2.98 0-1.42.74-2.12 1-2.41.26-.29.57-.36.76-.36h.55c.18 0 .41-.07.64.49.24.57.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.62-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.67.79 1.95.93.29.14.48.21.55.33.07.12.07.69-.17 1.37z"/>
+    </svg>
+    <span data-i18n="whatsapp.floatLabel">واتساب</span>
+  </a>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/quote.js"></script>
+</body>
+</html>

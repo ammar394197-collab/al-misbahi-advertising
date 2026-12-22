@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المصباحي للدعاية والإعلان | وكالة تصميم وهوية تجارية متكاملة</title>
+  <meta
+    name="description"
+    content="المصباحي للدعاية والإعلان — نصمم الهويات التجارية، المطبوعات، اللوحات الإعلانية، البنرات، والحملات الإعلانية بمعايير وكالات التصميم العالمية."
+  />
+  <meta name="theme-color" content="#0D0D0D" />
+
+  <!-- Pre-apply saved language direction before paint -->
+  <script>
+    (function () {
+      try {
+        var lang = localStorage.getItem("alm_lang");
+        if (lang === "en") {
+          document.documentElement.lang = "en";
+          document.documentElement.dir = "ltr";
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Fonts: IBM Plex Sans Arabic & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='6' fill='%230D0D0D'/%3E%3Cpath d='M18 6L28 18L18 30L8 18Z' fill='%23F54E14'/%3E%3Cpath d='M18 12L23 18L18 24L13 18Z' fill='%23FFFFFF'/%3E%3C/svg%3E" />
+</head>
+<body data-page="home">
+  <a href="#mainContent" class="skip-link" data-i18n="skip">انتقل إلى المحتوى الرئيسي</a>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="المصباحي للدعاية والإعلان">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="6" fill="#141414" />
+          <path d="M20 7L31 20L20 33L9 20L20 7Z" fill="#F54E14" />
+          <path d="M20 13.5L25.5 20L20 26.5L14.5 20L20 13.5Z" fill="#F7F5F2" />
+          <rect x="19" y="18.5" width="2" height="14.5" fill="#141414" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name" data-i18n="brand.name">المصباحي</span>
+          <span class="brand-sub" data-i18n="brand.sub">للدعاية والإعلان</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="#home" class="nav-link is-active" data-spy="home" data-i18n="nav.home">الرئيسية</a>
+        <a href="#about" class="nav-link" data-spy="about" data-i18n="nav.about">من نحن</a>
+        <a href="#services" class="nav-link" data-spy="services" data-i18n="nav.services">خدماتنا</a>
+        <a href="#portfolio" class="nav-link" data-spy="portfolio" data-i18n="nav.portfolio">أعمالنا</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="lang-toggle" id="langToggleHeader" data-lang-toggle aria-label="التبديل إلى اللغة الإنجليزية">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M2 12h20"></path>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+          <span class="lang-label">EN</span>
+        </button>
+
+        <a href="quote.html" class="btn btn-primary btn-sm header-cta-desktop" id="headerQuoteBtn">
+          <span data-i18n="nav.quote">طلب عرض سعر</span>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+          aria-label="فتح القائمة"
+        >
+          <span class="hamburger" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile menu">
+    <nav class="mobile-nav-list">
+      <a href="#home" class="mobile-nav-link">
+        <span data-i18n="nav.home">الرئيسية</span>
+        <span class="mobile-nav-index">01</span>
+      </a>
+      <a href="#about" class="mobile-nav-link">
+        <span data-i18n="nav.about">من نحن</span>
+        <span class="mobile-nav-index">02</span>
+      </a>
+      <a href="#services" class="mobile-nav-link">
+        <span data-i18n="nav.services">خدماتنا</span>
+        <span class="mobile-nav-index">03</span>
+      </a>
+      <a href="#portfolio" class="mobile-nav-link">
+        <span data-i18n="nav.portfolio">أعمالنا</span>
+        <span class="mobile-nav-index">04</span>
+      </a>
+      <a href="quote.html" class="mobile-nav-link">
+        <span data-i18n="nav.quote">طلب عرض سعر</span>
+        <span class="mobile-nav-index">05</span>
+      </a>
+    </nav>
+
+    <div class="mobile-drawer-footer">
+      <a href="quote.html" class="btn btn-primary">
+        <span data-i18n="hero.ctaPrimary">اطلب عرض سعر الآن</span>
+      </a>
+      <a href="#" class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer" data-whatsapp-link>
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.01c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.12.1-1.81-.11-.42-.13-.95-.31-1.64-.61-2.89-1.25-4.78-4.16-4.92-4.35-.14-.19-1.17-1.56-1.17-2.98 0-1.42.74-2.12 1-2.41.26-.29.57-.36.76-.36h.55c.18 0 .41-.07.64.49.24.57.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.62-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.67.79 1.95.93.29.14.48.21.55.33.07.12.07.69-.17 1.37z"/>
+        </svg>
+        <span data-i18n="ctaBand.whatsapp">تواصل عبر واتساب</span>
+      </a>
+    </div>
+  </div>
+
+  <main id="mainContent">
+    <!-- 1. Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="assets/hero-showcase.jpg"
+          alt=""
+          class="hero-bg-img"
+          fetchpriority="high"
+        />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="hero.eyebrow">المصباحي للدعاية والإعلان</p>
+          <h1 class="hero-title" data-i18n="hero.title">نصنع حضوراً بصرياً لا يُنسى لعلامتك التجارية</h1>
+          <p class="hero-desc" data-i18n="hero.desc">
+            وكالة دعاية وإعلان متخصصة في بناء الهويات البصرية الفاخرة، المطبوعات الاحترافية، اللوحات الإعلانية، والحملات التجارية المصممة لتحقيق أثر ملموس.
+          </p>
+          <div class="hero-cta-group">
+            <a href="quote.html" class="btn btn-primary btn-arrow" id="heroQuoteBtn">
+              <span data-i18n="hero.ctaPrimary">اطلب عرض سعر الآن</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#portfolio" class="btn btn-outline-light" id="heroPortfolioBtn">
+              <span data-i18n="hero.ctaSecondary">استعرض أعمالنا</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-bottom-bar">
+        <div class="container hero-bottom-inner">
+          <div class="hero-disciplines" aria-hidden="true">
+            <span data-i18n="hero.disc1">الهويات التجارية</span>
+            <span data-i18n="hero.disc2">المطبوعات والبروشورات</span>
+            <span data-i18n="hero.disc3">اللوحات الإعلانية</span>
+            <span data-i18n="hero.disc4">الحملات التجارية</span>
+          </div>
+          <a href="#about" class="scroll-indicator">
+            <span data-i18n="hero.scroll">اكتشف المزيد</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <polyline points="19 12 12 19 5 12"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Metrics Strip -->
+    <section class="metrics-strip" aria-label="Agency highlights">
+      <div class="container">
+        <div class="metrics-grid">
+          <div class="metric-item reveal">
+            <p class="metric-value"><span data-i18n="metrics.m1Val">12</span><span data-i18n="metrics.m1Unit">+</span></p>
+            <p class="metric-label" data-i18n="metrics.m1Label">سنوات من الخبرة الإعلانية</p>
+          </div>
+          <div class="metric-item reveal reveal-delay-1">
+            <p class="metric-value"><span data-i18n="metrics.m2Val">340</span><span data-i18n="metrics.m2Unit">+</span></p>
+            <p class="metric-label" data-i18n="metrics.m2Label">مشروع وهوية مكتملة</p>
+          </div>
+          <div class="metric-item reveal reveal-delay-2">
+            <p class="metric-value"><span data-i18n="metrics.m3Val">98</span><span data-i18n="metrics.m3Unit">%</span></p>
+            <p class="metric-label" data-i18n="metrics.m3Label">رضا العملاء واستمرارهم</p>
+          </div>
+          <div class="metric-item reveal reveal-delay-3">
+            <p class="metric-value"><span data-i18n="metrics.m4Val">48</span><span data-i18n="metrics.m4Unit">h</span></p>
+            <p class="metric-label" data-i18n="metrics.m4Label">متوسط سرعة الرد بعرض سعر</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About Us -->
+    <section class="about-section ivory-section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-visual reveal">
+            <div class="about-img-wrap">
+              <img
+                src="assets/about-studio.jpg"
+                alt="استوديو المصباحي للدعاية والإعلان"
+                data-i18n-alt="about.imgAlt"
+                loading="lazy"
+              />
+            </div>
+            <div class="about-caption-card">
+              <strong data-i18n="about.badgeNum">360°</strong>
+              <span data-i18n="about.badgeText">حلول دعائية متكاملة من الفكرة حتى التسليم النهائي</span>
+            </div>
+          </div>
+
+          <div class="about-body reveal reveal-delay-1">
+            <p class="eyebrow" data-i18n="about.eyebrow">من نحن</p>
+            <h2 class="section-title" data-i18n="about.title">فكر إبداعي جريء، وتنفيذ دقيق بمعايير عالمية</h2>
+            <p class="about-lead" data-i18n="about.lead">
+              في شركة المصباحي للدعاية والإعلان، نؤمن بأن التصميم الجيد ليس مجرد شكل جميل، بل أداة تجارية تبني الثقة وترفع قيمة العلامة.
+            </p>
+            <p class="about-text" data-i18n="about.body">
+              نعمل كشريك إبداعي وتنفيذي للشركات والمشاريع الطموحة، بدءاً من صياغة الهوية البصرية والشعار، مروراً بالمطبوعات واللوحات الإعلانية، ووصولاً إلى إطلاق الحملات التجارية المتكاملة التي تخاطب جمهورك بوضوح وتميز.
+            </p>
+
+            <div class="about-pillars">
+              <div class="pillar">
+                <h3 class="pillar-title" data-i18n="about.p1Title">إتقان بصري وهندسي</h3>
+                <p class="pillar-desc" data-i18n="about.p1Desc">اهتمام دقيق بالتكوين، الخطوط، الألوان، وجودة الطباعة والخامات.</p>
+              </div>
+              <div class="pillar">
+                <h3 class="pillar-title" data-i18n="about.p2Title">وضوح تجاري ومبيعات</h3>
+                <p class="pillar-desc" data-i18n="about.p2Desc">كل تصميم يُبنى لخدمة هدف تسويقي واضح وجذب العميل المستهدف.</p>
+              </div>
+              <div class="pillar">
+                <h3 class="pillar-title" data-i18n="about.p3Title">التزام صارم بالمواعيد</h3>
+                <p class="pillar-desc" data-i18n="about.p3Desc">جدول عمل شفاف ومراحل مراجعة واضحة تضمن التسليم في الوقت المحدد.</p>
+              </div>
+              <div class="pillar">
+                <h3 class="pillar-title" data-i18n="about.p4Title">جاهزية كاملة للطباعة والنشر</h3>
+                <p class="pillar-desc" data-i18n="about.p4Desc">تسليم ملفات احترافية بجميع الصيغ المطلوبة للرقمي والطباعي.</p>
+              </div>
+            </div>
+
+            <a href="quote.html" class="btn btn-dark btn-arrow">
+              <span data-i18n="about.cta">تحدث معنا عن مشروعك</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Our Services (Interactive Editorial Index) -->
+    <section class="services-section textured-dark dark-section" id="services">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div class="section-header-copy">
+            <p class="eyebrow" data-i18n="services.eyebrow">خدماتنا</p>
+            <h2 class="section-title" data-i18n="services.title">حلول دعائية وتصميمية مصممة لرفع حضورك</h2>
+            <p class="section-subtitle" style="margin-top: 0.9rem" data-i18n="services.subtitle">
+              نقدم باقة متكاملة من الخدمات البصرية والإعلانية التي تغطي جميع احتياجات العلامة التجارية تحت سقف واحد.
+            </p>
+          </div>
+          <a href="quote.html" class="btn btn-outline-light">
+            <span data-i18n="services.allQuoteCta">احصل على عرض مخصص</span>
+          </a>
+        </div>
+
+        <div class="services-layout">
+          <div class="services-list" id="servicesList"></div>
+
+          <aside class="services-preview" aria-hidden="true">
+            <div class="preview-frame" id="servicePreviewFrame"></div>
+            <div class="preview-caption">
+              <span data-i18n="services.previewLabel">معاينة الخدمة</span>
+              <strong id="servicePreviewTitle"></strong>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Portfolio (Filterable Gallery) -->
+    <section class="portfolio-section ivory-section" id="portfolio">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div class="section-header-copy">
+            <p class="eyebrow" data-i18n="portfolio.eyebrow">معرض الأعمال</p>
+            <h2 class="section-title" data-i18n="portfolio.title">مختارات من أعمالنا الإبداعية</h2>
+            <p class="section-subtitle" style="margin-top: 0.9rem" data-i18n="portfolio.subtitle">
+              نماذج تجريبية احترافية تعكس أسلوبنا في الهويات البصرية، المطبوعات، اللوحات الخارجية، والملصقات الإعلانية.
+            </p>
+          </div>
+        </div>
+
+        <div class="filter-bar" id="portfolioFilters" role="group" aria-label="Filter portfolio by category"></div>
+
+        <div class="portfolio-grid" id="portfolioGrid"></div>
+      </div>
+    </section>
+
+    <!-- Working Process -->
+    <section class="process-section white-section" id="process">
+      <div class="container">
+        <div class="reveal">
+          <p class="eyebrow" data-i18n="process.eyebrow">منهجية العمل</p>
+          <h2 class="section-title" data-i18n="process.title">أربع خطوات واضحة نحو نتيجة استثنائية</h2>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-step reveal">
+            <span class="process-num" data-i18n="process.s1Num">01</span>
+            <h3 class="process-title" data-i18n="process.s1Title">الاستماع والتحليل</h3>
+            <p class="process-desc" data-i18n="process.s1Desc">نفهم نشاطك، جمهورك المستهدف، وأهداف الحملة لتحديد الاتجاه البصري الأنسب.</p>
+          </article>
+          <article class="process-step reveal reveal-delay-1">
+            <span class="process-num" data-i18n="process.s2Num">02</span>
+            <h3 class="process-title" data-i18n="process.s2Title">التصور والتصميم</h3>
+            <p class="process-desc" data-i18n="process.s2Desc">نطور المفهوم الإبداعي ونقدم مقترحات مدروسة قابلة للتطبيق على أرض الواقع.</p>
+          </article>
+          <article class="process-step reveal reveal-delay-2">
+            <span class="process-num" data-i18n="process.s3Num">03</span>
+            <h3 class="process-title" data-i18n="process.s3Title">المراجعة والاعتماد</h3>
+            <p class="process-desc" data-i18n="process.s3Desc">نستمع لملاحظاتك ونضبط التفاصيل بدقة حتى الوصول إلى الصيغة النهائية المثالية.</p>
+          </article>
+          <article class="process-step reveal reveal-delay-3">
+            <span class="process-num" data-i18n="process.s4Num">04</span>
+            <h3 class="process-title" data-i18n="process.s4Title">الإنتاج والتسليم</h3>
+            <p class="process-desc" data-i18n="process.s4Desc">نسلمك الملفات النهائية جاهزة للنشر أو نتولى الإشراف الكامل على الطباعة والتركيب.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Quote CTA Band -->
+    <section class="cta-band textured-dark">
+      <div class="container cta-band-inner reveal">
+        <div>
+          <p class="eyebrow" data-i18n="ctaBand.eyebrow">هل أنت مستعد للبدء؟</p>
+          <h2 class="cta-band-title" data-i18n="ctaBand.title">دعنا نحول فكرتك إلى حضور بصري استثنائي</h2>
+          <p class="cta-band-desc" data-i18n="ctaBand.desc">
+            شاركنا تفاصيل مشروعك اليوم واحصل على عرض سعر واضح ومخصص خلال يومي عمل.
+          </p>
+        </div>
+
+        <div class="cta-band-actions">
+          <a href="quote.html" class="btn btn-primary btn-arrow" id="ctaBandQuoteBtn">
+            <span data-i18n="ctaBand.primary">اطلب عرض سعر</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+          <a href="#" class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer" data-whatsapp-link id="ctaBandWhatsAppBtn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.01c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.12.1-1.81-.11-.42-.13-.95-.31-1.64-.61-2.89-1.25-4.78-4.16-4.92-4.35-.14-.19-1.17-1.56-1.17-2.98 0-1.42.74-2.12 1-2.41.26-.29.57-.36.76-.36h.55c.18 0 .41-.07.64.49.24.57.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.62-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.67.79 1.95.93.29.14.48.21.55.33.07.12.07.69-.17 1.37z"/>
+            </svg>
+            <span data-i18n="ctaBand.whatsapp">تواصل عبر واتساب</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#home" class="brand">
+            <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <rect width="40" height="40" rx="6" fill="#181818" />
+              <path d="M20 7L31 20L20 33L9 20L20 7Z" fill="#F54E14" />
+              <path d="M20 13.5L25.5 20L20 26.5L14.5 20L20 13.5Z" fill="#F7F5F2" />
+              <rect x="19" y="18.5" width="2" height="14.5" fill="#181818" />
+            </svg>
+            <span class="brand-text">
+              <span class="brand-name" data-i18n="brand.name">المصباحي</span>
+              <span class="brand-sub" data-i18n="brand.sub">للدعاية والإعلان</span>
+            </span>
+          </a>
+          <p class="footer-about" data-i18n="footer.about">
+            المصباحي للدعاية والإعلان — وكالة متخصصة في تصميم الهويات التجارية، المطبوعات، اللوحات الإعلانية، والحملات التجارية بمعايير عصرية فاخرة.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading" data-i18n="footer.navHeading">روابط سريعة</h3>
+          <ul class="footer-links">
+            <li><a href="#home" class="footer-link" data-i18n="nav.home">الرئيسية</a></li>
+            <li><a href="#about" class="footer-link" data-i18n="nav.about">من نحن</a></li>
+            <li><a href="#services" class="footer-link" data-i18n="nav.services">خدماتنا</a></li>
+            <li><a href="#portfolio" class="footer-link" data-i18n="nav.portfolio">أعمالنا</a></li>
+            <li><a href="quote.html" class="footer-link" data-i18n="nav.quote">طلب عرض سعر</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading" data-i18n="footer.servicesHeading">الخدمات</h3>
+          <ul class="footer-links">
+            <li><a href="quote.html?service=identity" class="footer-link" data-i18n="portfolio.filters.identity">الهويات التجارية</a></li>
+            <li><a href="quote.html?service=print" class="footer-link" data-i18n="portfolio.filters.print">المطبوعات والبروشورات</a></li>
+            <li><a href="quote.html?service=billboards" class="footer-link" data-i18n="portfolio.filters.billboards">اللوحات الإعلانية</a></li>
+            <li><a href="quote.html?service=banners" class="footer-link" data-i18n="portfolio.filters.banners">البنرات والملصقات</a></li>
+            <li><a href="quote.html?service=ads" class="footer-link" data-i18n="portfolio.filters.ads">الإعلانات التجارية</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading" data-i18n="footer.contactHeading">تواصل معنا</h3>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+              <a href="tel:+966500000000" class="ltr-num">+966 50 000 0000</a>
+            </li>
+            <li class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <a href="mailto:info@almisbahi-adv.com" class="ltr-num">info@almisbahi-adv.com</a>
+            </li>
+            <li class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span data-contact-city>الرياض، المملكة العربية السعودية</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p data-i18n="footer.rights">© 2026 المصباحي للدعاية والإعلان. جميع الحقوق محفوظة.</p>
+        <p class="footer-note" data-i18n="footer.demoNote">مشروع تجريبي للعرض — بيانات الاتصال والأعمال لأغراض العرض التقديمي.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Lightbox Modal -->
+  <div
+    class="modal-backdrop"
+    id="projectModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-i18n-aria="portfolio.modal.closeAria" aria-label="إغلاق نافذة المشروع">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-media">
+        <img id="modalImg" src="" alt="" />
+        <button type="button" class="modal-nav-btn modal-prev" id="modalPrev" data-i18n-aria="portfolio.modal.prevAria" aria-label="المشروع السابق">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+        <button type="button" class="modal-nav-btn modal-next" id="modalNext" data-i18n-aria="portfolio.modal.nextAria" aria-label="المشروع التالي">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div>
+          <p class="eyebrow" id="modalCategory"></p>
+          <h2 class="modal-title" id="modalTitle"></h2>
+          <p class="modal-desc" id="modalDesc"></p>
+
+          <div class="modal-specs">
+            <div>
+              <p class="spec-label" data-i18n="portfolio.modal.client">القطاع</p>
+              <p class="spec-value" id="modalClient"></p>
+            </div>
+            <div>
+              <p class="spec-label" data-i18n="portfolio.modal.year">السنة</p>
+              <p class="spec-value ltr-num" id="modalYear"></p>
+            </div>
+            <div>
+              <p class="spec-label" data-i18n="portfolio.modal.category">التصنيف</p>
+              <p class="spec-value" id="modalCatSpec"></p>
+            </div>
+            <div>
+              <p class="spec-label" data-i18n="portfolio.modal.deliverables">المخرجات</p>
+              <p class="spec-value" id="modalDeliverables"></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <a href="quote.html" class="btn btn-primary btn-arrow" id="modalQuoteBtn">
+            <span data-i18n="portfolio.modal.ctaQuote">اطلب مشروعاً مشابهاً</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+          <a href="#" class="btn btn-whatsapp" id="modalWhatsAppBtn" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.01c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.12.1-1.81-.11-.42-.13-.95-.31-1.64-.61-2.89-1.25-4.78-4.16-4.92-4.35-.14-.19-1.17-1.56-1.17-2.98 0-1.42.74-2.12 1-2.41.26-.29.57-.36.76-.36h.55c.18 0 .41-.07.64.49.24.57.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.62-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.67.79 1.95.93.29.14.48.21.55.33.07.12.07.69-.17 1.37z"/>
+            </svg>
+            <span data-i18n="portfolio.modal.ctaWhatsApp">استفسر عبر واتساب</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="#"
+    class="whatsapp-float"
+    id="whatsappFloat"
+    target="_blank"
+    rel="noopener noreferrer"
+    data-whatsapp-link
+    data-i18n-aria="whatsapp.floatAria"
+    aria-label="تواصل معنا مباشرة عبر واتساب"
+  >
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.01c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.12.1-1.81-.11-.42-.13-.95-.31-1.64-.61-2.89-1.25-4.78-4.16-4.92-4.35-.14-.19-1.17-1.56-1.17-2.98 0-1.42.74-2.12 1-2.41.26-.29.57-.36.76-.36h.55c.18 0 .41-.07.64.49.24.57.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.62-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.67.79 1.95.93.29.14.48.21.55.33.07.12.07.69-.17 1.37z"/>
+    </svg>
+    <span data-i18n="whatsapp.floatLabel">واتساب</span>
+  </a>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
