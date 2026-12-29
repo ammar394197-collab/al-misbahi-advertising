@@ -22,7 +22,7 @@
   }
 
   function buildWhatsAppUrl(message) {
-    const number = (window.ALM_CONTACT && window.ALM_CONTACT.whatsappNumber) || "966500000000";
+    const number = (window.ALM_CONTACT && window.ALM_CONTACT.whatsappNumber) || "966559854903";
     return `https://wa.me/${number}?text=${encodeURIComponent(message)}`;
   }
 

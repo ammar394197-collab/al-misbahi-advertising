@@ -3,8 +3,8 @@
    ========================================================================== */
 
 window.ALM_CONTACT = {
-  whatsappNumber: "966500000000", // Demo number ready to replace with real client number
-  phoneDisplay: "+966 50 000 0000",
+  whatsappNumber: "966559854903",
+  phoneDisplay: "+966 55 985 4903",
   email: "info@almisbahi-adv.com",
   cityAr: "الرياض، المملكة العربية السعودية",
   cityEn: "Riyadh, Saudi Arabia",
